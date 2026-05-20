@@ -1,0 +1,33 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>APP Alerta</title>
+</head>
+<body>
+  <h1>App GitHub</h1>
+  <p>Bem-vindo ao repositório do App Alerta!</p>.
+  <input id="username" type="text" placeholder="Digite seu usuário ">
+  <input id="password" type="password" placeholder="Digite sua senha">
+  <button id="btnentrar">Entrar</button>
+
+  <script>
+    const btnentrar = document.getElementById("btnentrar");
+    
+    function validarLogin() { 
+      const username = document.getElementById("username").value;
+      const password = document.getElementById("password").value;
+
+      if (username === "Lucas" && password === "123456"){
+        alert("Login bem-sucedido!");
+      } else {
+        alert("Usuário ou senha incorretos. Tente novamente.");
+      }
+    }
+    
+    
+    btnentrar.addEventListener('click', validarLogin);
+  </script>
+</body>
+</html>
